@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(odbcinst:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

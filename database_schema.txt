@@ -1,0 +1,310 @@
+
+Table: dbo.Clients
+  - ClientSerialNo: int NOT NULL
+  - ClientID: varchar(10) NOT NULL
+  - AcceptBookings: bit NOT NULL
+  - Title: varchar(10) NULL
+  - Initials: varchar(2) NULL
+  - Surname: varchar(20) NULL
+  - FirstName: varchar(25) NULL
+  - Salutation: varchar(30) NULL
+  - Department: varchar(30) NULL
+  - Company: varchar(40) NULL
+  - Address1: varchar(50) NULL
+  - Address2: varchar(50) NULL
+  - Address3: varchar(35) NULL
+  - Address4: varchar(35) NULL
+  - PostCode: varchar(15) NULL
+  - PostCodeID: varchar(15) NULL
+  - International: bit NOT NULL
+  - PropertyID: varchar(20) NULL
+  - TelNo1: varchar(25) NULL
+  - TelNo1Comment: varchar(25) NULL
+  - TelNo2: varchar(25) NULL
+  - TelNo2Comment: varchar(25) NULL
+  - TelNo3: varchar(25) NULL
+  - TelNo3Comment: varchar(25) NULL
+  - FaxNo: varchar(25) NULL
+  - FaxNoComment: varchar(25) NULL
+  - EMail: varchar(100) NULL
+  - EMailOld: varchar(100) NULL
+  - TemplateQuote: varchar(10) NULL
+  - TemplateProvisional: varchar(10) NULL
+  - TemplateFirm: varchar(10) NULL
+  - SendVia: varchar(25) NULL
+  - SendPreDepartureEmail: bit NOT NULL
+  - SendFollowUpEmail: bit NOT NULL
+  - SendTravelReviews: bit NOT NULL
+  - PricingScheme: varchar(25) NULL
+  - ClientDiscountPercent: numeric NULL
+  - BookingType: varchar(10) NULL
+  - Livery: varchar(10) NULL
+  - ApplyVehicleTypeSurcharges: bit NOT NULL
+  - VehicleTracking: bit NOT NULL
+  - InvoiceID: varchar(10) NULL
+  - DepositRequired: bit NULL
+  - VATNo: varchar(20) NULL
+  - VATCode: tinyint NULL
+  - CreditLimit: int NULL
+  - OverdueDays: smallint NULL
+  - OverdueFrom: varchar(25) NULL
+  - TermsOfTrade: varchar(50) NULL
+  - InvoiceMethod: varchar(25) NULL
+  - InvoiceType: varchar(25) NULL
+  - SendInvoiceVia: varchar(25) NULL
+  - PrivateHireInvoiceDesignSerialNo: int NULL
+  - ContractInvoiceDesignSerialNo: int NULL
+  - ContractPassengerInvoiceDesignSerialNo: int NULL
+  - FreeEntryInvoiceDesignSerialNo: int NULL
+  - PrivateHireCopyInvoiceDesignSerialNo: int NULL
+  - ContractCopyInvoiceDesignSerialNo: int NULL
+  - ContractPassengerCopyInvoiceDesignSerialNo: int NULL
+  - FreeEntryCopyInvoiceDesignSerialNo: int NULL
+  - WebPassword: varchar(25) NULL
+  - CoachManagerOnlinePassword: varchar(100) NULL
+  - Code1: varchar(10) NULL
+  - Code2: varchar(10) NULL
+  - Code3: varchar(10) NULL
+  - Code4: varchar(10) NULL
+  - Code5: varchar(10) NULL
+  - Notes: varchar(5000) NULL
+  - Collected: bit NOT NULL
+  - Suspend: bit NOT NULL
+  - Deleted: bit NOT NULL
+  - APIClient: bit NOT NULL
+  - LastUpdated: datetime NOT NULL
+  - DateCreated: datetime NOT NULL
+  - Stamp: timestamp NOT NULL
+
+Table: dbo.Drivers
+  - DriverSerialNo: int NOT NULL
+  - DriverID: varchar(10) NOT NULL
+  - DriverType: varchar(10) NOT NULL
+  - Schedule: bit NOT NULL
+  - Subcontractor: bit NOT NULL
+  - DriverPortalAccess: bit NOT NULL
+  - Title: varchar(10) NULL
+  - Initials: varchar(2) NULL
+  - Surname: varchar(20) NULL
+  - FirstName: varchar(20) NULL
+  - Address1: varchar(50) NULL
+  - Address2: varchar(50) NULL
+  - Address3: varchar(35) NULL
+  - Address4: varchar(35) NULL
+  - PostCode: varchar(15) NULL
+  - International: bit NOT NULL
+  - TelNo1: varchar(25) NULL
+  - TelNo1Comment: varchar(25) NULL
+  - TelNo1ClientShare: bit NOT NULL
+  - TelNo2: varchar(25) NULL
+  - TelNo2Comment: varchar(25) NULL
+  - TelNo2ClientShare: bit NOT NULL
+  - TelNo3: varchar(25) NULL
+  - TelNo3Comment: varchar(25) NULL
+  - TelNo3ClientShare: bit NOT NULL
+  - FaxNo: varchar(25) NULL
+  - FaxNoComment: varchar(25) NULL
+  - EMail: varchar(100) NULL
+  - PartTime: bit NOT NULL
+  - SecondaryDriver: bit NOT NULL
+  - UsualVehicle: varchar(10) NULL
+  - CompanyID: varchar(10) NULL
+  - Base: varchar(10) NULL
+  - LicenceNumber: varchar(25) NULL
+  - LicenceSurname: varchar(20) NULL
+  - LicenceFirstName: varchar(20) NULL
+  - LicenceAddress1: varchar(50) NULL
+  - LicenceAddress2: varchar(50) NULL
+  - LicenceAddress3: varchar(35) NULL
+  - LicenceAddress4: varchar(35) NULL
+  - LicencePostCode: varchar(15) NULL
+  - LicenceIssueNumber: smallint NULL
+  - LicenceValidFrom: datetime NULL
+  - LicenceValidTo: datetime NULL
+  - Gender: varchar(10) NULL
+  - LicenceStatusCode: varchar(2) NULL
+  - DateOfBirth: datetime NULL
+  - EmploymentStarted: datetime NULL
+  - EmploymentFinished: datetime NULL
+  - PaperWorkTickets: bit NOT NULL
+  - DriverPortalWorkTickets: bit NOT NULL
+  - MobileWorkTickets: varchar(15) NULL
+  - PayrollID: varchar(25) NULL
+  - PayrollCompanyID: varchar(10) NULL
+  - PayrollUnionID: varchar(10) NULL
+  - PayrollType: varchar(12) NULL
+  - PayrollMethod: varchar(25) NULL
+  - Salary: money NULL
+  - MinimumDutyHours: numeric NULL
+  - PayrollDriversCode1SerialNo: int NULL
+  - PayrollDriversCode2SerialNo: int NULL
+  - PayrollDriversCode3SerialNo: int NULL
+  - PayrollDriversCode4SerialNo: int NULL
+  - PayrollDriversCode5SerialNo: int NULL
+  - DailyOvertime: bit NOT NULL
+  - DailyOvertimeOverrideDefaults: bit NOT NULL
+  - DailyOvertimeBasis: varchar(10) NULL
+  - DailyOvertimePayrollSchemeSerialNo: int NULL
+  - DailyOvertimeHours: numeric NULL
+  - DailyOvertimePayMultiplier: numeric NULL
+  - PeriodOvertime: bit NULL
+  - PeriodOvertimeOverrideDefaults: bit NULL
+  - PeriodOvertimeBasis: varchar(10) NULL
+  - PeriodOvertimePayrollSchemeSerialNo: int NULL
+  - PeriodOvertimeHours: numeric NULL
+  - PeriodOvertimePayMultiplier: numeric NULL
+  - DailyGuaranteePayrollSchemeSerialNo: int NULL
+  - PeriodGuaranteePayrollSchemeSerialNo: int NULL
+  - WebPassword: varchar(100) NULL
+  - Notes: varchar(5000) NULL
+  - LicenceCheckDriverID: varchar(50) NULL
+  - LicenceCheckConsentRequestDate: datetime NULL
+  - LicenceCheckConsentGUID: varchar(50) NULL
+  - LicenceCheckConsentExpiryDate: datetime NULL
+  - LicenceCheckLastRetrievalDate: datetime NULL
+  - LicenceCheckLastRetrievalGUID: varchar(50) NULL
+  - ConnectExported: bit NOT NULL
+  - Suspend: bit NOT NULL
+  - Deleted: bit NOT NULL
+  - DateCreated: datetime NOT NULL
+  - Stamp: timestamp NOT NULL
+
+Table: dbo.PrivateHireDrivers
+  - PrivateHireDriverID: int NOT NULL
+  - PrivateHireVehicleID: int NOT NULL
+  - DriverType: varchar(10) NOT NULL
+  - DriverID: varchar(10) NULL
+  - AutoAllocate: bit NOT NULL
+  - WorkTicketNote: varchar(100) NULL
+  - DriverNotified: bit NOT NULL
+  - WorkTicketPrinted: bit NOT NULL
+  - DriverPortalWorkTicketEnabled: bit NOT NULL
+  - DriverPortalWorkTicketViewed: datetime NULL
+  - DriverPortalWorkTicketEmailed: datetime NULL
+  - MobileWorkTicketGUID: varchar(250) NULL
+  - MobileWorkTicketStatus: varchar(10) NULL
+  - ClientVehicleTrackingExported: bit NOT NULL
+  - LastUpdated: datetime NOT NULL
+  - AcknowledgedTime: datetime NULL
+  - AcknowledgedBy: varchar(100) NULL
+
+Table: dbo.PrivateHires
+  - PrivateHireID: int NOT NULL
+  - ClientID: varchar(10) NOT NULL
+  - BookingType: varchar(10) NULL
+  - CompanyID: varchar(10) NOT NULL
+  - BaseSerialNo: int NULL
+  - OperatorID: varchar(10) NULL
+  - Status: varchar(20) NOT NULL
+  - HoldInvoice: bit NOT NULL
+  - DepositRequested: money NOT NULL
+  - AlternativeSendVia: varchar(25) NULL
+  - AlternativeFaxNo: varchar(25) NULL
+  - AlternativeEmail: varchar(100) NULL
+  - Invoice: bit NOT NULL
+  - Price: money NULL
+  - PriceIncVAT: bit NOT NULL
+  - VATCode: tinyint NULL
+  - VATPercent: numeric NULL
+  - VAT: money NULL
+  - Total: money NULL
+  - NominalCode: varchar(10) NULL
+  - PricingSchemeSerialNo: int NULL
+  - PricePeriodSerialNo: int NULL
+  - PriceBandSerialNo: int NULL
+  - ClientReference1: varchar(20) NULL
+  - ClientReference2: varchar(20) NULL
+  - InvoiceDescription: varchar(250) NULL
+  - InvoicePrinted: bit NOT NULL
+  - HoldPreDeparture: bit NOT NULL
+  - PreDepartureSentDateTime: datetime NULL
+  - HoldFollowUp: bit NOT NULL
+  - FollowUpSentDateTime: datetime NULL
+  - HoldTravelReview: bit NOT NULL
+  - TravelReviewLastError: varchar(250) NULL
+  - TravelReviewSentDateTime: datetime NULL
+  - Cancelled: bit NOT NULL
+  - LockedAt: datetime NULL
+  - LockedBy: int NULL
+  - TourVehicleSerialNo: int NULL
+  - TourVehicleGUID: uniqueidentifier NULL
+  - HomePickupVehicleSerialNo: int NULL
+  - HomePickupVehicleGUID: uniqueidentifier NULL
+  - HomeSetdownVehicleSerialNo: int NULL
+  - HomeSetdownVehicleGUID: uniqueidentifier NULL
+  - PickupVehicleSerialNo: int NULL
+  - PickupVehicleGUID: uniqueidentifier NULL
+  - SetdownVehicleSerialNo: int NULL
+  - SetdownVehicleGUID: uniqueidentifier NULL
+  - ExportedDate: datetime NULL
+  - DTEExportedDate: datetime NULL
+  - DateCreated: datetime NOT NULL
+  - Stamp: timestamp NOT NULL
+
+Table: dbo.PrivateHireVehicles
+  - PrivateHireVehicleID: int NOT NULL
+  - PrivateHireMovementID: int NOT NULL
+  - Seats: smallint NOT NULL
+  - VehicleType: varchar(10) NOT NULL
+  - Price: money NULL
+  - PriceIncVAT: bit NOT NULL
+  - VATCode: tinyint NULL
+  - VATPercent: numeric NULL
+  - VAT: money NULL
+  - Total: money NULL
+  - NominalCode: varchar(10) NULL
+  - VehicleID: varchar(10) NULL
+  - VehicleServiceID: varchar(50) NULL
+  - PricingScheme: varchar(25) NULL
+  - PricePeriodSerialNo: int NULL
+  - PriceBandSerialNo: int NULL
+  - VehicleTypeSurchargePercent: numeric NULL
+  - ConnectBookingReference: int NULL
+  - ConnectMovementVehicleSerialNo: int NULL
+  - ConnectSubcontractorPrice: money NULL
+  - ConnectUploadDateTime: datetime NULL
+  - PBSTourVehicleSerialNo: int NULL
+  - LastUpdated: datetime NOT NULL
+  - CleanedTime: datetime NULL
+  - CleanedBy: varchar(100) NULL
+
+Table: dbo.Vehicles
+  - VehicleSerialNo: int NOT NULL
+  - VehicleID: varchar(10) NOT NULL
+  - Schedule: bit NOT NULL
+  - Subcontractor: bit NOT NULL
+  - VMS: bit NOT NULL
+  - RegistrationMark: varchar(10) NULL
+  - Seats: smallint NULL
+  - VehicleType: varchar(10) NULL
+  - Livery: varchar(10) NULL
+  - CompanyID: varchar(10) NULL
+  - Base: varchar(10) NULL
+  - FleetNo: varchar(10) NULL
+  - GPSUnitID: varchar(25) NULL
+  - ClientTracking: bit NOT NULL
+  - MobileTelNo: varchar(25) NULL
+  - LicenceCategory: varchar(20) NULL
+  - Automatic: bit NULL
+  - FuelType: varchar(15) NULL
+  - IFTAFuelTypeSerialNo: int NULL
+  - FirstRegistered: datetime NULL
+  - DatePurchased: datetime NULL
+  - PurchaseDistance: numeric NULL
+  - PurchasePrice: money NULL
+  - PurchasedFrom: varchar(50) NULL
+  - DateSold: datetime NULL
+  - SaleDistance: numeric NULL
+  - SalePrice: money NULL
+  - SoldTo: varchar(50) NULL
+  - BodyMakeType: varchar(50) NULL
+  - BodyNo: varchar(50) NULL
+  - ChassisMakeType: varchar(50) NULL
+  - ChassisNo: varchar(50) NULL
+  - EngineMakeType: varchar(50) NULL
+  - EngineNo: varchar(50) NULL
+  - Notes: varchar(5000) NULL
+  - Suspend: bit NOT NULL
+  - ConnectExported: bit NOT NULL
+  - DateCreated: datetime NOT NULL
+  - Stamp: timestamp NOT NULL
